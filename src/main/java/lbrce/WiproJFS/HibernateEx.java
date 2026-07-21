@@ -17,12 +17,14 @@ public class HibernateEx {
         
         try {
             // Using a new ID but an existing Roll Number to trigger the rule
-            Students student = new Students(103, "Alice", "R2002");
-            
-            session.persist(student); 
+            Students student = new Students(101, "Irfan", "23761A05F2");
+//            Students s = session.get(Students.class,"23761A05E9");
+//            session.remove(s);
+            session.persist(student);
             tx.commit();
             System.out.println("\n>>> SUCCESS: Data successfully saved to college_db students table! <<<\n");
-            
+//            System.out.print("Removed Object Details: "+s);
+            System.out.println(student);
         } catch (ConstraintViolationException e) {
             if (tx != null) tx.rollback();
             

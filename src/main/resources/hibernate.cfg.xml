@@ -2,16 +2,17 @@
 <hibernate-configuration>
     <session-factory>
         <!-- 1. Database Connection Settings -->
-        <property name="hibernate.connection.driver_class">com.mysql.cj.jdbc.Driver</property>
-        <property name="hibernate.connection.url">jdbc:mysql://localhost:3306/college_db</property>
-        <property name="hibernate.connection.username">root</property>
-        <property name="hibernate.connection.password">irfan</property>
+        <property name="hibernate.connection.driver_class">org.postgresql.Driver</property>
+        <property name="hibernate.connection.url">jdbc:postgresql://localhost:5432/college_db</property>
+		<property name="hibernate.connection.username">postgres</property>
+		<property name="hibernate.connection.password">irfan</property>
+
 
         <!-- 2. JDBC Connection Pool Settings -->
         <property name="hibernate.connection.pool_size">5</property>
 
         <!-- 3. SQL Dialect -->
-        <property name="hibernate.dialect">org.hibernate.dialect.MySQLDialect</property>
+        
 
         <!-- 4. SQL Debugging -->
         <property name="hibernate.show_sql">true</property>

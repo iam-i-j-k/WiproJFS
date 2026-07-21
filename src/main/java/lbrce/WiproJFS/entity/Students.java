@@ -6,16 +6,16 @@ import jakarta.persistence.Id;
 import jakarta.persistence.Table;
 
 @Entity
-@Table(name = "students")
+@Table(name = "student")
 public class Students {
 
-    @Id
     @Column(name = "ID")
     private int id;
 
     @Column(name = "NAME", length = 10)
     private String name;
 
+    @Id
     @Column(name = "ROLL", length = 10, unique=true)
     private String roll;
 
